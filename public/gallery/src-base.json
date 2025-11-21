@@ -98,6 +98,26 @@
         "600": "/gallery/01/thumb/600/10.jpg"
       },
       "full": "/gallery/01/10.jpg"
+    },
+    {
+      "id": "11",
+      "thumbs": {
+        "200": "/gallery/01/thumb/200/11.jpg",
+        "367": "/gallery/01/thumb/367/11.jpg",
+        "600": "/gallery/01/thumb/600/11.jpg"
+      },
+      "full": "/gallery/01/11.jpg"
+    }
+  ],
+  "02": [
+    {
+      "id": "0",
+      "thumbs": {
+        "200": "/gallery/02/thumb/200/0.jpg",
+        "367": "/gallery/02/thumb/367/0.jpg",
+        "600": "/gallery/02/thumb/600/0.jpg"
+      },
+      "full": "/gallery/02/0.jpg"
     }
   ]
 }
